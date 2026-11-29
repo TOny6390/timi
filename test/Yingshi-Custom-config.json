@@ -2,6 +2,14 @@
   "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Yingshi-Custom-Spider.jar;md5;067ec08e4080a3efc834360561c1c0ac",
   "sites": [
     {
+      "key": "豆瓣",
+      "name": "豆瓣 • 首页",
+      "type": 3,
+      "api": "csp_Douban",
+      "searchable": 0,
+      "indexs": 1
+    },
+    {
       "key": "天堂",
       "name": "天堂 • APP",
       "type": 3,
@@ -101,14 +109,6 @@
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
     },
     {
-      "key": "豆瓣",
-      "name": "豆瓣 • 首页",
-      "type": 3,
-      "api": "csp_Douban",
-      "searchable": 0,
-      "indexs": 1
-    },
-    {
       "name": "潮流┃APP",
       "type": 3,
       "key": "潮流",
@@ -172,7 +172,7 @@
     },
     {
       "key": "KaiFan",
-      "name": "🍚┆开饭┆4K",
+      "name": "开饭• 4K",
       "type": 3,
       "api": "csp_KaiFan",
       "searchable": 1,
@@ -183,7 +183,7 @@
     },
     {
       "key": "shangtou",
-      "name": "🫠┆上头┆4K",
+      "name": "上头• 4K",
       "type": 3,
       "api": "csp_ShangTou",
       "searchable": 1,
@@ -194,7 +194,7 @@
     },
     {
       "key": "LaiChuang",
-      "name": "🛏️┆赖床┆4K",
+      "name": "赖床• 4K",
       "type": 3,
       "api": "csp_LaiChuang",
       "searchable": 1,
@@ -205,7 +205,7 @@
     },
     {
       "key": "凝光",
-      "name": "✨┆凝光┆4K",
+      "name": "凝光• 4K",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -216,7 +216,7 @@
     },
     {
       "key": "Guazi",
-      "name": "🍉┆瓜子┆影视",
+      "name": "瓜子• 影视",
       "type": 3,
       "api": "csp_Guazi",
       "searchable": 1,
@@ -224,7 +224,7 @@
     },
     {
       "key": "DJHub",
-      "name": "🎭┆短剧┆聚合",
+      "name": "短剧• 聚合",
       "type": 3,
       "api": "csp_DJHub",
       "searchable": 1,
