@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Yingshi-Custom-Spider.jar;md5;1bd3a6231141b8f7f31a17c2e76f5413",
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Yingshi-Custom-Spider.jar;md5;067ec08e4080a3efc834360561c1c0ac",
   "sites": [
     {
       "key": "天堂",
@@ -234,5 +234,6 @@
       "changeable": 1,
       "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
     }
-  ]
+  ],
+  "lives": []
 }
