@@ -2,19 +2,11 @@
   "spider": "",
   "sites": [
     {
-      "key": "魔都资源",
-      "name": "魔都资源",
+      "key": "dyttzy",
+      "name": "电影天堂资源",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "360资源",
-      "name": "360资源",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod",
+      "api": "http://dyttzy.tv/api.php/provide/vod/",
+      "detail": "http://dyttzy.tv",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -29,57 +21,11 @@
       "filterable": 1
     },
     {
-      "key": "魔都动漫",
-      "name": "魔都动漫",
+      "key": "jjzy",
+      "name": "吉吉资源",
       "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "天涯影视",
-      "name": "天涯影视",
-      "type": 1,
-      "api": "https://tyyszy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "非凡资源",
-      "name": "非凡资源",
-      "type": 1,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "U酷影视",
-      "name": "U酷影视",
-      "type": 1,
-      "api": "https://api.ukuapi88.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "iqiyizy",
-      "name": "爱奇艺影视",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "detail": "https://iqiyizy.com/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "juliang",
-      "name": "巨量资源",
-      "type": 1,
-      "api": "https://api.juliang.live/api/provide/vod/",
-      "detail": "https://juliang.app/",
+      "api": "https://jjzy.tv/api.php/provide/vod/",
+      "detail": "https://jjzy.tv/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -105,6 +51,15 @@
       "filterable": 1
     },
     {
+      "key": "非凡资源",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "https://api.ffzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "jyzy",
       "name": "金鹰资源",
       "type": 1,
@@ -115,41 +70,20 @@
       "filterable": 1
     },
     {
-      "key": "jisu",
-      "name": "极速资源",
+      "key": "U酷影视",
+      "name": "U酷影视",
       "type": 1,
-      "api": "http://www.jisuzy.com/api.php/provide/vod/",
-      "detail": "http://www.jisuzy.com/",
+      "api": "https://api.ukuapi88.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "hhzy",
-      "name": "豪华资源",
+      "key": "iqiyizy",
+      "name": "爱奇艺影视",
       "type": 1,
-      "api": "https://haohuazy.com/api.php/provide/vod/",
-      "detail": "https://haohuazy.com/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "jjzy",
-      "name": "吉吉资源",
-      "type": 1,
-      "api": "https://jjzy.tv/api.php/provide/vod/",
-      "detail": "https://jjzy.tv/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "dyttzy",
-      "name": "电影天堂资源",
-      "type": 1,
-      "api": "http://dyttzy.tv/api.php/provide/vod/",
-      "detail": "http://dyttzy.tv",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "detail": "https://iqiyizy.com/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
