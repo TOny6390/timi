@@ -1,0 +1,196 @@
+{
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/custom_spider.jar;md5;81128430cc335faab3a534ca0e5590aa",
+  "lives": [],
+  "wallpaper": "https://www.dmoe.cc/random.php",
+  "sites": [
+    {
+      "key": "kkys",
+      "name": "可可影视┃聚合(多线自动切换)",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "",
+      "indexs": 1
+    },
+    {
+      "key": "kkys_s2",
+      "name": "可可┃优质[2]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=2"
+    },
+    {
+      "key": "kkys_s4",
+      "name": "可可┃非凡[4]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=4"
+    },
+    {
+      "key": "kkys_s7",
+      "name": "可可┃G源[7]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=7"
+    },
+    {
+      "key": "kkys_s9",
+      "name": "可可┃暴风系[9]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=9"
+    },
+    {
+      "key": "kkys_s12",
+      "name": "可可┃量子[12]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=12"
+    },
+    {
+      "key": "kkys_s14",
+      "name": "可可┃速播[14]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=14"
+    },
+    {
+      "key": "kkys_s18",
+      "name": "可可┃P源[18]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=18"
+    },
+    {
+      "key": "kkys_s19",
+      "name": "可可┃X源[19]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=19"
+    },
+    {
+      "key": "kkys_s21",
+      "name": "可可┃ikun[21]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=21"
+    },
+    {
+      "key": "kkys_s22",
+      "name": "可可┃K源[22]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=22"
+    },
+    {
+      "key": "kkys_s27",
+      "name": "可可┃暴风[27]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=27"
+    },
+    {
+      "key": "kkys_s29",
+      "name": "可可┃R源[29]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=29"
+    },
+    {
+      "key": "kkys_s33",
+      "name": "可可┃H源[33]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=33"
+    },
+    {
+      "key": "kkys_s36",
+      "name": "可可┃极速[36]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=36"
+    },
+    {
+      "key": "kkys_s39",
+      "name": "可可┃电影天堂[39]",
+      "type": 3,
+      "api": "csp_Kkys",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "ext": "sourceId=39"
+    },
+    {
+      "key": "hongniu",
+      "name": "搜索┃红牛采集",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jyzy",
+      "name": "搜索┃金鹰采集",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ffzy",
+      "name": "搜索┃非凡采集",
+      "type": 1,
+      "api": "https://ffzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "_note": "2026-12-02 Scrapling 复核生成。首页/分类/详情结构未变（电影/连续剧各 48 条详情链接，今日更新 24 条）。sourceId 实抓为 2,4,7,9,12,14,18,19,21,22,27,29,33,36,39,35,41；JAR 全局屏蔽 35(APP专属)与 41(签名跳裸IP易403)，故列入 15 个线路站 + 1 个聚合站。可可搜索由服务端 JS 异步加载，故 csp_Kkys 全部 searchable=0；搜索交由 3 条 type:1 采集站承担（2026-12-02 实测均 HTTP 200 合法 JSON）。spider 为 gh-proxy 加速的完整 URL，JAR 部署在仓库 test/jar/custom_spider.jar（md5 80cc58b0ffc1d2691b040fc418f7224f），config.json 部署在 test/ 根目录；JarLoader 只识别 http/file 前缀，故不能用 ./jar/ 相对路径。gh-proxy 限流返回错误页时，JarLoader 会自动回退直连 raw.githubusercontent.com 重试一次。 2026-12-02 重新编译 JAR：javac(source8)->d8(min-api21)->确定性ZIP，DEX 内容与旧版字节一致(md5 b3bde41822e63be709f7b683405d341a)，jar md5 因 ZIP 时间戳更新为 81128430cc335faab3a534ca0e5590aa。"
+}
