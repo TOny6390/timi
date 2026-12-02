@@ -22,6 +22,86 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "line=any"
+    },
+    {
+      "key": "kanju_lv3",
+      "name": "看剧AI┃1080P官方S",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "line=lv3"
+    },
+    {
+      "key": "kanju_lv2",
+      "name": "看剧AI┃1080P官方Z",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "line=lv2"
+    },
+    {
+      "key": "kanju_rrys",
+      "name": "看剧AI┃1080P官方R",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "line=rrys"
+    },
+    {
+      "key": "kanju_bytedance",
+      "name": "看剧AI┃抖音官方",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "line=bytedance"
+    },
+    {
+      "key": "kanju_lv5",
+      "name": "看剧AI┃专享4K",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "line=lv5"
+    },
+    {
+      "key": "kanju_yun_1080",
+      "name": "看剧AI┃1080P专享U",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "line=yun-1080"
+    },
+    {
+      "key": "kanju_cloudflare",
+      "name": "看剧AI┃海外官方",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "line=cloudflare"
+    },
+    {
+      "key": "kanju_cloudflare_4k",
+      "name": "看剧AI┃4K海外官方",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "line=cloudflare-4k"
     }
   ]
 }
