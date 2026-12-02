@@ -5,7 +5,7 @@
   "sites": [
     {
       "key": "kanju",
-      "name": "看剧AI┃自动优选线路",
+      "name": "自动优选线路",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
@@ -15,7 +15,7 @@
     },
     {
       "key": "kanju_all",
-      "name": "看剧AI┃全部免费线路",
+      "name": "全部免费线路",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
@@ -25,7 +25,7 @@
     },
     {
       "key": "kanju_lv3",
-      "name": "看剧AI┃1080P官方S",
+      "name": "1080P官方S",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
@@ -35,7 +35,7 @@
     },
     {
       "key": "kanju_lv2",
-      "name": "看剧AI┃1080P官方Z",
+      "name": "1080P官方Z",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
@@ -45,7 +45,7 @@
     },
     {
       "key": "kanju_rrys",
-      "name": "看剧AI┃1080P官方R",
+      "name": "1080P官方R",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
@@ -55,7 +55,7 @@
     },
     {
       "key": "kanju_bytedance",
-      "name": "看剧AI┃抖音官方",
+      "name": "抖音官方",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
@@ -65,7 +65,7 @@
     },
     {
       "key": "kanju_lv5",
-      "name": "看剧AI┃专享4K",
+      "name": "专享4K",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
@@ -75,7 +75,7 @@
     },
     {
       "key": "kanju_yun_1080",
-      "name": "看剧AI┃1080P专享U",
+      "name": "1080P专享U",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
@@ -85,7 +85,7 @@
     },
     {
       "key": "kanju_cloudflare",
-      "name": "看剧AI┃海外官方",
+      "name": "海外官方",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
@@ -95,7 +95,7 @@
     },
     {
       "key": "kanju_cloudflare_4k",
-      "name": "看剧AI┃4K海外官方",
+      "name": "4K海外官方",
       "type": 3,
       "api": "csp_Kanju",
       "searchable": 1,
