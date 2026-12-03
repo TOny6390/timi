@@ -1,0 +1,84 @@
+{
+  "sites": [
+    {
+      "key": "hnzy",
+      "name": "红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "detail": "https://hongniuzy.net/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "1080zyk",
+      "name": "1080zyk",
+      "type": 1,
+      "api": "https://1080zyk2.com/inc/apijson.php",
+      "detail": "https://1080zyk2.com/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dyttzy",
+      "name": "电影天堂资源",
+      "type": 1,
+      "api": "http://dyttzy.tv/api.php/provide/vod/",
+      "detail": "http://dyttzy.tv/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ffzy",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "detail": "https://ffzy5.tv/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "bfzy",
+      "name": "暴风资源",
+      "type": 1,
+      "api": "https://bfzy2.tv/api.php/provide/vod",
+      "detail": "https://bfzy2.tv/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jyzy",
+      "name": "金鹰资源",
+      "type": 1,
+      "api": "https://jinyingzy.com/api.php/provide/vod/",
+      "detail": "https://jinyingzy.com/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "sbzy",
+      "name": "速播资源",
+      "type": 1,
+      "api": "http://www.suboziyuan.net/api.php/provide/vod/",
+      "detail": "http://www.suboziyuan.net/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jjzy",
+      "name": "吉吉资源",
+      "type": 1,
+      "api": "https://jjzy.tv/api.php/provide/vod/",
+      "detail": "https://jjzy.tv/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ]
+}
