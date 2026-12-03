@@ -1,87 +1,84 @@
 {
-  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/kanju_spider.jar;md5;9be7a9308390a97e0fb908d6eca72319",
-  "lives": [],
-  "wallpaper": "https://www.dmoe.cc/random.php",
   "sites": [
     {
-      "key": "kanju_lv3",
-      "name": "1080P官方S",
-      "type": 3,
-      "api": "csp_Kanju",
+      "key": "hnzy",
+      "name": "红牛资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "detail": "https://hongniuzy.net/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "line=lv3"
+      "filterable": 1
     },
     {
-      "key": "kanju_lv2",
-      "name": "1080P官方Z",
-      "type": 3,
-      "api": "csp_Kanju",
+      "key": "1080zyk",
+      "name": "1080zyk",
+      "type": 1,
+      "api": "https://1080zyk2.com/inc/apijson.php",
+      "detail": "https://1080zyk2.com/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "line=lv2"
+      "filterable": 1
     },
     {
-      "key": "kanju_rrys",
-      "name": "1080P官方R",
-      "type": 3,
-      "api": "csp_Kanju",
+      "key": "dyttzy",
+      "name": "电影天堂资源",
+      "type": 1,
+      "api": "http://dyttzy.tv/api.php/provide/vod/",
+      "detail": "http://dyttzy.tv/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "line=rrys"
+      "filterable": 1
     },
     {
-      "key": "kanju_bytedance",
-      "name": "抖音官方",
-      "type": 3,
-      "api": "csp_Kanju",
+      "key": "ffzy",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "detail": "https://ffzy5.tv/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "line=bytedance"
+      "filterable": 1
     },
     {
-      "key": "kanju_lv5",
-      "name": "专享4K",
-      "type": 3,
-      "api": "csp_Kanju",
+      "key": "bfzy",
+      "name": "暴风资源",
+      "type": 1,
+      "api": "https://bfzy2.tv/api.php/provide/vod",
+      "detail": "https://bfzy2.tv/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "line=lv5"
+      "filterable": 1
     },
     {
-      "key": "kanju_yun_1080",
-      "name": "1080P专享U",
-      "type": 3,
-      "api": "csp_Kanju",
+      "key": "jyzy",
+      "name": "金鹰资源",
+      "type": 1,
+      "api": "https://jinyingzy.com/api.php/provide/vod/",
+      "detail": "https://jinyingzy.com/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "line=yun-1080"
+      "filterable": 1
     },
     {
-      "key": "kanju_cloudflare",
-      "name": "海外官方",
-      "type": 3,
-      "api": "csp_Kanju",
+      "key": "sbzy",
+      "name": "速播资源",
+      "type": 1,
+      "api": "http://www.suboziyuan.net/api.php/provide/vod/",
+      "detail": "http://www.suboziyuan.net/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "line=cloudflare"
+      "filterable": 1
     },
     {
-      "key": "kanju_cloudflare_4k",
-      "name": "4K海外官方",
-      "type": 3,
-      "api": "csp_Kanju",
+      "key": "jjzy",
+      "name": "吉吉资源",
+      "type": 1,
+      "api": "https://jjzy.tv/api.php/provide/vod/",
+      "detail": "https://jjzy.tv/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0,
-      "ext": "line=cloudflare-4k"
+      "filterable": 1
     }
   ]
 }
