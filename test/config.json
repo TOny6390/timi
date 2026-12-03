@@ -1,28 +1,8 @@
 {
-  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/kanju_spider.jar;md5;8d2ecf94990799fb3eb7e105d208484b",
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/kanju_spider.jar;md5;0d4518211520e0657cbf91df0d5e6669",
   "lives": [],
   "wallpaper": "https://www.dmoe.cc/random.php",
   "sites": [
-    {
-      "key": "kanju",
-      "name": "自动优选线路",
-      "type": 3,
-      "api": "csp_Kanju",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": ""
-    },
-    {
-      "key": "kanju_all",
-      "name": "全部免费线路",
-      "type": 3,
-      "api": "csp_Kanju",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "line=any"
-    },
     {
       "key": "kanju_lv3",
       "name": "1080P官方S",
