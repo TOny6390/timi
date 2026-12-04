@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Yingshi-Custom-Spider.jar;md5;067ec08e4080a3efc834360561c1c0ac",
+  "spider": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Yingshi-Custom-Spider.jar;md5;067ec08e4080a3efc834360561c1c0ac",
   "sites": [
     {
       "key": "豆瓣",
@@ -8,26 +8,6 @@
       "api": "csp_Douban",
       "searchable": 0,
       "indexs": 1
-    },
-    {
-      "key": "天堂",
-      "name": "天堂• APP",
-      "type": 3,
-      "api": "csp_AppDrama",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "appName": "电影天堂",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.dytiantang.one",
-        "host": "",
-        "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
-        "version": "3.0.0.7",
-        "decrypt": "0"
-      }
     },
     {
       "key": "橘汁",
@@ -39,34 +19,14 @@
       "filterable": 1,
       "ext": {
         "appName": "橘汁",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09\/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu\/kZSY\/R8stwJoiitki3gwIDAQAB",
         "dataKey": "ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==",
         "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
         "pkg": "com.asjdhjhd.mgd.p3",
         "host": "",
-        "site": "https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt",
+        "site": "https:\/\/1848463092.cdn.123clouddisk.com\/1848463092\/cct\/az.txt",
         "version": "3.0.7.0",
         "decrypt": "1"
-      }
-    },
-    {
-      "key": "华谊",
-      "name": "华谊• APP",
-      "type": 3,
-      "api": "csp_AppDrama",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "appName": "华谊",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
-        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "com.lxf.sncgtzxyx",
-        "host": "",
-        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
-        "version": "6.0.0.1",
-        "decrypt": "0"
       }
     },
     {
@@ -79,12 +39,12 @@
       "filterable": 1,
       "ext": {
         "appName": "小苹果",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO\/qLr6\/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI\/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
         "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
         "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
         "pkg": "com.juechufsh.android.xpg1",
         "host": "",
-        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "site": "https:\/\/xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com\/app_xpg_android.txt",
         "version": "1.0.0.3",
         "decrypt": "0"
       }
@@ -100,15 +60,15 @@
       "name": "金牌• 影视",
       "type": 3,
       "api": "csp_Jpys",
-      "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
+      "ext": "https:\/\/www.sunnafh.com,https:\/\/m.sizhengxt.com,https:\/\/m.jiabaide.cn"
     },
     {
       "name": "潮流┃APP",
       "type": 3,
       "key": "潮流",
       "api": "csp_AppRJ",
-      "ext": "http://v.rbotv.cn",
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
+      "ext": "http:\/\/v.rbotv.cn",
+      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
     },
     {
       "name": "干饭┃APP",
@@ -117,16 +77,16 @@
       "api": "csp_AppDrama2",
       "ext": {
         "appName": "小苹果",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO\/qLr6\/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI\/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
         "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
         "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
         "pkg": "com.juechufsh.android.xpg1",
         "host": "",
-        "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
+        "site": "https:\/\/xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com\/app_xpg_android.txt",
         "version": "1.0.0.3",
         "decrypt": "0"
       },
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
+      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
     },
     {
       "name": "行动┃APP",
@@ -135,16 +95,16 @@
       "api": "csp_AppDrama2",
       "ext": {
         "appName": "华谊",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09\/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu\/kZSY\/R8stwJoiitki3gwIDAQAB",
         "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
         "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
         "pkg": "com.lxf.sncgtzxyx",
         "host": "",
-        "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
+        "site": "https:\/\/1851089669.cdn.123clouddisk.com\/1851089669\/44107727",
         "version": "6.0.0.1",
         "decrypt": "1"
       },
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
+      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
     },
     {
       "name": "再来┃APP",
@@ -153,16 +113,16 @@
       "api": "csp_AppDrama2",
       "ext": {
         "appName": "电影天堂",
-        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO\/qLr6\/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI\/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
         "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
         "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
         "pkg": "com.dytiantang.one",
         "host": "",
-        "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
+        "site": "https:\/\/dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com\/app_dyttandroid.txt",
         "version": "3.0.0.7",
         "decrypt": "0"
       },
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
+      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
     },
     {
       "key": "KaiFan",
@@ -172,8 +132,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "AfLGR2SW/7tjQA3K8Qgg5u7AG1NNWsCVAVxfMv/V44kP5aqzon5weT9IvX2w2KtBeMpAxc+Y0yRLN0eXf6oiuLw=",
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
+      "ext": "AfLGR2SW\/7tjQA3K8Qgg5u7AG1NNWsCVAVxfMv\/V44kP5aqzon5weT9IvX2w2KtBeMpAxc+Y0yRLN0eXf6oiuLw=",
+      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
     },
     {
       "key": "shangtou",
@@ -184,7 +144,7 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "Ab723PUSGcnjpXT6567J5El7ZP+7lqBKJnQzkeqdAaVU29VedG35Y36vvAZWXOyL7tUL38RB0IWmvwZj4wWtuwyEOmAg2Nbpi1z46QBiBTmY",
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
+      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
     },
     {
       "key": "LaiChuang",
@@ -194,8 +154,8 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "AVlJ4J+D/3DMzdKAQnig/9ckDSQU7H+PyPyOE/q+m7eGkaZ9YjDkVXgq17TjYCHuvJa0UinsvgwPiAVd51fKuA0=",
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
+      "ext": "AVlJ4J+D\/3DMzdKAQnig\/9ckDSQU7H+PyPyOE\/q+m7eGkaZ9YjDkVXgq17TjYCHuvJa0UinsvgwPiAVd51fKuA0=",
+      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
     },
     {
       "key": "凝光",
@@ -205,8 +165,8 @@
       "searchable": 1,
       "filterable": 1,
       "changeable": 0,
-      "ext": "AbHckdJkP3IQGfQAetQhutxB3VjOrW67VMoOo8mAdc9grkAgbVv7bUgWbHKHHabksz8nJklfQrFKo56OYXkhQ936PGDo/33ZU4cnkGGALgUlbfxoJoT/TJ/KZwRlYHiajg==",
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
+      "ext": "AbHckdJkP3IQGfQAetQhutxB3VjOrW67VMoOo8mAdc9grkAgbVv7bUgWbHKHHabksz8nJklfQrFKo56OYXkhQ936PGDo\/33ZU4cnkGGALgUlbfxoJoT\/TJ\/KZwRlYHiajg==",
+      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
     },
     {
       "key": "Guazi",
@@ -214,19 +174,7 @@
       "type": 3,
       "api": "csp_Guazi",
       "searchable": 1,
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
-    },
-    {
-      "key": "DJHub",
-      "name": "短剧• 聚合",
-      "type": 3,
-      "api": "csp_DJHub",
-      "searchable": 1,
-      "quickSearch": 1,
-      "genre": "shortdrama",
-      "filterable": 1,
-      "changeable": 1,
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
+      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
     }
   ],
   "lives": []
