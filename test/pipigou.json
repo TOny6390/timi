@@ -12,7 +12,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "api=http://134.175.20.168:6600&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&account=cb5d915cc55a71e3&password=cb5d915cc55a71e3&client=http://134.175.20.168:7700//Client&ckinfo=06ca66081731f2c929618d20c2c8e703&machineid=cb5d915cc55a71e3&edition=8.81&app=2"
+      "ext": "api=http://134.175.20.168:6600&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&account=e15d86e51dea9333&password=e15d86e51dea9333&client=http://134.175.20.168:7700//Client&ckinfo=117d6aaf0a0ec9b8aef8809182d1d603&machineid=e15d86e51dea9333&edition=8.81&app=2"
     }
   ],
   "lives": [
