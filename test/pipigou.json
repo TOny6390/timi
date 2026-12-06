@@ -1,0 +1,26 @@
+{
+  "name": "皮皮狗",
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/pipigou.jar?v=2",
+  "wallpaper": "",
+  "logo": "",
+  "sites": [
+    {
+      "key": "pipigou",
+      "name": "皮皮狗",
+      "type": 3,
+      "api": "csp_Pipigou",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "api=http://134.175.20.168:6600&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&client=http://134.175.20.168:7700//Client&edition=8.81&app=2"
+    }
+  ],
+  "lives": [
+    {
+      "name": "皮皮狗直播",
+      "type": 0,
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/live.m3u",
+      "playerType": 1
+    }
+  ]
+}
