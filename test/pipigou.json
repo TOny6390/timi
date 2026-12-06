@@ -1,12 +1,12 @@
 {
-  "name": "皮皮狗",
-  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/pipigou.jar?v=3",
+  "name": "畅越",
+  "spider": "./pipigou.jar",
   "wallpaper": "",
   "logo": "",
   "sites": [
     {
       "key": "pipigou",
-      "name": "皮皮狗",
+      "name": "畅越",
       "type": 3,
       "api": "csp_Pipigou",
       "searchable": 1,
@@ -17,13 +17,13 @@
   ],
   "lives": [
     {
-      "name": "皮皮狗直播",
+      "name": "畅越直播",
       "type": 0,
       "url": "http://smzb.bypbwxx.top/zhibo/shengma/%E7%A5%9E%E9%A9%AC99%E7%9B%B4%E6%92%AD.txt",
       "playerType": 1
     },
     {
-      "name": "皮皮狗直播(备用)",
+      "name": "畅越直播(备用)",
       "api": "csp_Pipigou",
       "ext": "api=http://134.175.20.168:6600&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&client=http://134.175.20.168:7700//Client&edition=8.81&app=2"
     }
