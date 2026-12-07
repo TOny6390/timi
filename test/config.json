@@ -3,7 +3,7 @@
   "sites": [
     {
       "key": "豆瓣",
-      "name": "豆瓣• 首页",
+      "name": "豆瓣 • 首页",
       "type": 3,
       "api": "csp_Douban",
       "searchable": 0,
@@ -11,7 +11,7 @@
     },
     {
       "key": "华谊",
-      "name": "华谊• APP",
+      "name": "华谊 • APP",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -31,7 +31,7 @@
     },
     {
       "key": "天堂",
-      "name": "天堂• APP",
+      "name": "天堂 • APP",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -51,7 +51,7 @@
     },
     {
       "key": "橘汁",
-      "name": "橘汁• APP",
+      "name": "橘汁 • APP",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -71,7 +71,7 @@
     },
     {
       "key": "苹果",
-      "name": "苹果• APP",
+      "name": "苹果 • APP",
       "type": 3,
       "api": "csp_AppDrama",
       "searchable": 1,
@@ -90,7 +90,7 @@
       }
     },
     {
-      "name": "潮流┃APP",
+      "name": "潮流 • APP",
       "type": 3,
       "key": "潮流",
       "api": "csp_AppRJ",
@@ -98,7 +98,7 @@
       "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
     },
     {
-      "name": "干饭┃APP",
+      "name": "干饭 • APP",
       "type": 3,
       "key": "干饭",
       "api": "csp_AppDrama2",
@@ -116,7 +116,7 @@
       "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
     },
     {
-      "name": "行动┃APP",
+      "name": "行动 • APP",
       "type": 3,
       "key": "行动",
       "api": "csp_AppDrama2",
@@ -135,7 +135,7 @@
     },
     {
       "key": "KaiFan",
-      "name": "开饭• 4K",
+      "name": "开饭 • 4K",
       "type": 3,
       "api": "csp_KaiFan",
       "searchable": 1,
@@ -146,7 +146,7 @@
     },
     {
       "key": "shangtou",
-      "name": "上头• 4K",
+      "name": "上头 • 4K",
       "type": 3,
       "api": "csp_ShangTou",
       "searchable": 1,
