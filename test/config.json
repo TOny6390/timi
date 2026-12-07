@@ -132,28 +132,6 @@
         "decrypt": "1"
       },
       "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Feimao-4Sites-Spider.jar;md5;7c084b54529efb9493180a80d52ce2ec"
-    },
-    {
-      "key": "KaiFan",
-      "name": "开饭 • 4K",
-      "type": 3,
-      "api": "csp_KaiFan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "AfLGR2SW\/7tjQA3K8Qgg5u7AG1NNWsCVAVxfMv\/V44kP5aqzon5weT9IvX2w2KtBeMpAxc+Y0yRLN0eXf6oiuLw=",
-      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
-    },
-    {
-      "key": "shangtou",
-      "name": "上头 • 4K",
-      "type": 3,
-      "api": "csp_ShangTou",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "Ab723PUSGcnjpXT6567J5El7ZP+7lqBKJnQzkeqdAaVU29VedG35Y36vvAZWXOyL7tUL38RB0IWmvwZj4wWtuwyEOmAg2Nbpi1z46QBiBTmY",
-      "jar": "https:\/\/gh-proxy.com\/raw.githubusercontent.com\/TOny6390\/timi\/refs\/heads\/main\/test\/jar\/Moyu-6Sites-Spider.jar;md5;9b1d04ca88d86b44c0d78d14501c6325"
     }
   ],
   "lives": []
