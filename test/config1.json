@@ -1,0 +1,17 @@
+{
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/kanju_spider.jar;md5;7aa0708e2aa01ebc5df0f87e4e1566e6",
+  "lives": [],
+  "wallpaper": "https://www.dmoe.cc/random.php",
+  "sites": [
+    {
+      "key": "kanju",
+      "name": "看剧AI",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": ""
+    }
+  ]
+}
