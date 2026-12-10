@@ -1,0 +1,222 @@
+{
+  "name": "畅越",
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Yingshi-Merged-Spider.jar;md5;3724e21e71b658caa68b16008f7f5843",
+  "wallpaper": "https://www.dmoe.cc/random.php",
+  "logo": "",
+  "sites": [
+    {
+      "key": "kanju",
+      "name": "看剧 • APP",
+      "type": 3,
+      "api": "csp_Kanju",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": ""
+    },
+    {
+      "key": "niuniu",
+      "name": "南风 • APP",
+      "type": 3,
+      "api": "csp_Niuniu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "timeout": 30,
+      "ext": ""
+    },
+    {
+      "key": "pipigou",
+      "name": "飘若 • APP",
+      "type": 3,
+      "api": "csp_Pipigou",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "api=http://134.175.20.168:6600&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&client=http://134.175.20.168:7700//Client&edition=8.81&app=2"
+    },
+    {
+      "key": "hnzy",
+      "name": "优选• APP",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "dyttzy",
+      "name": "优选• APP",
+      "type": 1,
+      "api": "http://dyttzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "ffzy",
+      "name": "优选• APP",
+      "type": 1,
+      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "bfzy",
+      "name": "优选• APP",
+      "type": 1,
+      "api": "https://bfzy2.tv/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jyzy",
+      "name": "优选• APP",
+      "type": 1,
+      "api": "https://jinyingzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "sbzy",
+      "name": "优选• APP",
+      "type": 1,
+      "api": "http://www.suboziyuan.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "jjzy",
+      "name": "优选• APP",
+      "type": 1,
+      "api": "https://jjzy.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "lives": [
+    {
+      "name": "畅快直播",
+      "type": 0,
+      "url": "0",
+      "api": "csp_Niuniu",
+      "playerType": 1,
+      "ua": "",
+      "epg": "",
+      "logo": "",
+      "ext": ""
+    },
+    {
+      "name": "畅越直播",
+      "type": 0,
+      "url": "http://smzb.bypbwxx.top/zhibo/shengma/%E7%A5%9E%E9%A9%AC99%E7%9B%B4%E6%92%AD.txt",
+      "playerType": 1
+    },
+    {
+      "name": "畅越直播(备用)",
+      "api": "csp_Pipigou",
+      "ext": "api=http://134.175.20.168:6600&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&client=http://134.175.20.168:7700//Client&edition=8.81&app=2"
+    }
+  ],
+  "parses": [
+    {
+      "name": "菲菲资源（屏蔽海外）",
+      "type": 1,
+      "url": "http://91.110.167.179:6100/jx/ff.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "youku",
+          "iqiyi",
+          "qiyi",
+          "letv",
+          "sohu",
+          "tudou",
+          "pptv",
+          "mgtv",
+          "wasu",
+          "bilibili"
+        ]
+      }
+    },
+    {
+      "name": "极速资源",
+      "type": 1,
+      "url": "http://91.110.167.179:6100/jx/jszy.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "youku",
+          "iqiyi",
+          "qiyi",
+          "letv",
+          "sohu",
+          "tudou",
+          "pptv",
+          "mgtv",
+          "wasu",
+          "bilibili"
+        ]
+      }
+    }
+  ],
+  "rules": [
+    {
+      "name": "畅快源",
+      "hosts": [
+        "ccc.chaojichaojichanga.com",
+        "nn.123xiangshang.com",
+        "dyup.ruxiangsuisu.cn",
+        "hlsztemgsplive.miguvideo.com"
+      ],
+      "regex": []
+    }
+  ],
+  "flags": [
+    "m3u8",
+    "mp4"
+  ],
+  "ijk": [
+    {
+      "group": "软解码",
+      "options": [
+        {
+          "category": 4,
+          "name": "opensles",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "framedrop",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "group": "硬解码",
+      "options": [
+        {
+          "category": 4,
+          "name": "mediacodec",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-auto-rotate",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-handle-resolution-change",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}
