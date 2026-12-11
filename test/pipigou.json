@@ -12,7 +12,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "api=http://134.175.20.168:6600&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&client=http://134.175.20.168:7700//Client&edition=8.81&app=2"
+      "ext": "api=http://43.248.116.62:2026&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&client=http://134.175.20.168:7700//Client&edition=8.81&app=2"
     }
   ],
   "lives": [
@@ -25,7 +25,7 @@
     {
       "name": "畅越直播(备用)",
       "api": "csp_Pipigou",
-      "ext": "api=http://134.175.20.168:6600&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&client=http://134.175.20.168:7700//Client&edition=8.81&app=2"
+      "ext": "api=http://43.248.116.62:2026&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&client=http://134.175.20.168:7700//Client&edition=8.81&app=2"
     }
   ]
 }
