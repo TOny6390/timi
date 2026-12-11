@@ -1,0 +1,23 @@
+{
+  "spider": "dashixiong.jar?v=1;md5;dbc302719e36cb0d7a0fd65452b0de1f",
+  "sites": [
+    {
+      "key": "dashixiong",
+      "name": "大师兄",
+      "type": 3,
+      "api": "csp_Dashixiong",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "http://appp.dsx.ac"
+    }
+  ],
+  "parses": [
+    {
+      "name": "Json解析",
+      "type": 3,
+      "url": "https://www.360kan.com"
+    }
+  ],
+  "lives": []
+}
