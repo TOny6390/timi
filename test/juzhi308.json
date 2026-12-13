@@ -1,5 +1,5 @@
 {
-  "spider": "./juzhi308.jar;md5;526723c4d97125654fcbf63d78203180",
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/juzhi308.jar;md5;526723c4d97125654fcbf63d78203180",
   "sites": [
     {
       "key": "juzhi308",
