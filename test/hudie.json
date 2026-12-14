@@ -1,0 +1,17 @@
+{
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/hudie.jar?v=1;md5;7fa29592e22f0ed9e97285aca5b05c08",
+  "sites": [
+    {
+      "key": "hudie",
+      "name": "蝴蝶影院",
+      "type": 3,
+      "api": "csp_Hudie",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "http://111.170.141.168:89;63cd7cdf649e54ef4e156133bfd3d911"
+    }
+  ],
+  "parses": [],
+  "lives": []
+}
