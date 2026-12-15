@@ -1,0 +1,17 @@
+{
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/isy.jar;md5;fb6b9df0ad5793cafe023690095eb969",
+  "sites": [
+    {
+      "key": "isy",
+      "name": "邦宁云播",
+      "type": 3,
+      "api": "csp_Isy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": ""
+    }
+  ],
+  "parses": [],
+  "lives": []
+}
