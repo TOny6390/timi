@@ -1,0 +1,17 @@
+{
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/ysdq.jar;md5;95227afba798befaa29d1a5437fa6e2e",
+  "sites": [
+    {
+      "key": "ysdq",
+      "name": "影视大全",
+      "type": 3,
+      "api": "csp_Ysdq",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": ""
+    }
+  ],
+  "parses": [],
+  "lives": []
+}
