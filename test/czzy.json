@@ -1,0 +1,17 @@
+{
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/czzy.jar;md5;8f23a442753a7c6c71c6fb73ae3612f2",
+  "sites": [
+    {
+      "key": "czzy",
+      "name": "厂长资源",
+      "type": 3,
+      "api": "csp_Czzy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": ""
+    }
+  ],
+  "parses": [],
+  "lives": []
+}
