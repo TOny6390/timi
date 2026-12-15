@@ -1,0 +1,17 @@
+{
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/kvm4k.jar;md5;412b25773835b7e08b4fc715220fd401",
+  "sites": [
+    {
+      "key": "kvm4k",
+      "name": "4K影视",
+      "type": 3,
+      "api": "csp_Kvm4k",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "https://www.4kvm.net"
+    }
+  ],
+  "parses": [],
+  "lives": []
+}
