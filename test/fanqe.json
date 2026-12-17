@@ -1,0 +1,22 @@
+{
+  "wallpaper": "https://img.xiguazypic.com/upload/vod/20261209-1/3c6799f86c5331cd26d65180e4799fbc.jpg",
+  "sites": [
+    {
+      "key": "fanqe",
+      "name": "番茄酱影视",
+      "type": 3,
+      "api": "csp_Fanqe",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/fanqe.jar",
+      "md5": "55dc4d6cd6c7ce8d0efd28cbd2de7f59",
+      "ext": "https://fanqe.cc",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
