@@ -1,0 +1,21 @@
+{
+  "sites": [
+    {
+      "key": "dongpian",
+      "name": "懂片帝",
+      "type": 3,
+      "api": "csp_Dongpian",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/dongpian.jar;md5;87c37888b92109726387f67673095c21",
+      "md5": "87c37888b92109726387f67673095c21",
+      "ext": "https://dongpiandi.ai",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
