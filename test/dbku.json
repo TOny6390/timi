@@ -1,0 +1,21 @@
+{
+  "sites": [
+    {
+      "key": "dbku",
+      "name": "独播库",
+      "type": 3,
+      "api": "csp_Dbku",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/dbku.jar;md5;65a9272858208821e9069b9d4d6adbfe",
+      "md5": "65a9272858208821e9069b9d4d6adbfe",
+      "ext": "https://www.dbku.tv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
