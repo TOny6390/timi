@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "miaocy",
+      "name": "喵次元动画",
+      "type": 3,
+      "api": "csp_Miaocy",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/miaocy.jar;md5;cda82ad4acc62bde8150ca09f9df7958",
+      "ext": "https://www.miaocy.cc|https://miaocy.cc",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
