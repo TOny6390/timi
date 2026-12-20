@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "pianku",
+      "name": "片库",
+      "type": 3,
+      "api": "csp_Pianku",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/pianku.jar;md5;dadef8adac5e104cc7bceaf9033769f7",
+      "ext": "https://4k.pianku.online|https://4k01.pianku.online|https://4k02.pianku.online|https://4k03.pianku.online|https://nullbr111.pianku.online|https://nullbr222.pianku.online|https://nullbr333.pianku.online",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
