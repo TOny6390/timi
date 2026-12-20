@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "taiee",
+      "name": "太乙电影",
+      "type": 3,
+      "api": "csp_Taiee",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/taiee.jar;md5;1e4f54a49358dfdd3ca241cc1ffc3870",
+      "ext": "https://ww88.taiee.xyz|https://ww96.taiee.xyz",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
