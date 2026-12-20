@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "xinshixun",
+      "name": "新视讯",
+      "type": 3,
+      "api": "csp_Xinshixun",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/xinshixun.jar;md5;8cc742f6b48b3b813ab9f75b5e23290b",
+      "ext": "https://m.sunnafh.com|https://m.zhangjiajieqh.com|https://m.rjjrz8f7t.com|https://m.qqqedhk63.com",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
