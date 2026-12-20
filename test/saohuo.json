@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "saohuo",
+      "name": "骚火电影",
+      "type": 3,
+      "api": "csp_Saohuo",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/saohuo.jar;md5;51e41fbabf1378b153858d65f0e58d02",
+      "ext": "https://saohuo.vip|https://shdy5.us|https://shdy2.com",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
