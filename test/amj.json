@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "amj",
+      "name": "爱美剧",
+      "type": 3,
+      "api": "csp_Amj",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/amj.jar;md5;af8230b65b571a994238cf86b7318948",
+      "ext": "https://amj70.com|https://aimeiju.org|https://amj35.com|https://amj83.com|https://amj94.com|prewarm=2",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
