@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "kekegui",
+      "name": "可可龟",
+      "type": 3,
+      "api": "csp_Kekegui",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/kekegui.jar;md5;c9298c10a81e55c3b173b005996be2ff",
+      "ext": "https://kekegui.xyz|https://www.kekegui.xyz|https://kekegui.com",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
