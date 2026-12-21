@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "hanjutv",
+      "name": "韩剧TV",
+      "type": 3,
+      "api": "csp_Hanjutv",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/hanjutv.jar;md5;a52f127add2f6e5d61f56f63ff119f20",
+      "ext": "https://hanjutv.vip",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
