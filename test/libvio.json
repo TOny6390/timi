@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "libvio",
+      "name": "LIBVIO",
+      "type": 3,
+      "api": "csp_Libvio",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/libvio.jar;md5;8f0f12225acc2f828f41e3eb9d7c0019",
+      "ext": "https://www.libvio.pw|https://libvio.host|https://www.libvio.to|https://libviobd.com|https://www.libviohd.com|https://libvio.in",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
