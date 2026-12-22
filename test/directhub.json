@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "directhub",
+      "name": "直连聚合",
+      "type": 1,
+      "api": "csp_DirectHub",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/directhub.jar;md5;66eed2004147b6b89f483f5755174636",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
