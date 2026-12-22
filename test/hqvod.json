@@ -5,7 +5,7 @@
       "name": "高清点播",
       "type": 3,
       "api": "csp_Hqvod",
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/hqvod.jar;md5;08e5ce3bb368bc91e1b3660329d1e910",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/hqvod.jar;md5;53d65190a52a68bf76322d1fc30bd036",
       "ext": "https://hqvod.com|https://www.hqvod.com",
       "searchable": 1,
       "quickSearch": 1,
