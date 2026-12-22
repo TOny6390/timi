@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "hqvod",
+      "name": "高清点播",
+      "type": 3,
+      "api": "csp_Hqvod",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/hqvod.jar;md5;0f32d3c06c44416c846200351299664b",
+      "ext": "https://hqvod.com|https://www.hqvod.com",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
