@@ -5,7 +5,7 @@
       "name": "直连聚合",
       "type": 3,
       "api": "csp_DirectHub",
-      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/directhub.jar;md5;e229b662a242e4cb9473c623b92beff0",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/directhub.jar;md5;d860bb6146959065b3daf79fe56dc1bd",
       "ext": "",
       "searchable": 1,
       "quickSearch": 1,
