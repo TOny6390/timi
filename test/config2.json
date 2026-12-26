@@ -1,0 +1,244 @@
+{
+  "name": "畅越",
+  "home": "douban_self",
+  "spider": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/Yingshi-Merged-SpiderM.jar;md5;9361a4c71045acef53b051e4ce2d6284",
+  "wallpaper": "https://www.dmoe.cc/random.php",
+  "logo": "",
+  "sites": [
+    {
+      "key": "douban_self",
+      "name": "豆瓣自建·片单筛选",
+      "type": 3,
+      "api": "csp_DoubanSelf",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "indexs": 1,
+      "ext": ""
+    },
+    {
+      "key": "追剧兔",
+      "name": "追剧兔影视",
+      "type": 3,
+      "api": "csp_Zhuijutu",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://zhuijutu.com"
+    },
+    {
+      "key": "fanqe",
+      "name": "番茄酱影视",
+      "type": 3,
+      "api": "csp_Fanqe",
+      "ext": "https://fanqe.cc",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "dongpian",
+      "name": "懂片帝",
+      "type": 3,
+      "api": "csp_Dongpian",
+      "ext": "https://dongpiandi.ai",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "kvm4k",
+      "name": "4K影视",
+      "type": 3,
+      "api": "csp_Kvm4k",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": ""
+    },
+    {
+      "key": "czzy",
+      "name": "厂长资源",
+      "type": 3,
+      "api": "csp_Czzy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": ""
+    },
+    {
+      "key": "kkys",
+      "name": "可可影视",
+      "type": 3,
+      "api": "csp_Kkys",
+      "ext": "https://www.kkys01.com",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "hudie",
+      "name": "蝴蝶影视",
+      "type": 3,
+      "api": "csp_Hudie",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "http://111.170.141.168:89;63cd7cdf649e54ef4e156133bfd3d911"
+    },
+    {
+      "key": "juzhi308",
+      "name": "橘子影视",
+      "type": 3,
+      "api": "csp_Juzhi308",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "ext": "http://vip1.hzhcbkj.cn"
+    },
+    {
+      "key": "dduo",
+      "name": "多多影视",
+      "type": 3,
+      "api": "csp_Dduo",
+      "ext": "https://dduotv.com",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "miaocy",
+      "name": "喵次元动画",
+      "type": 3,
+      "api": "csp_Miaocy",
+      "ext": "https://www.miaocy.cc|https://miaocy.cc",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "lives": [
+    {
+      "name": "畅快直播",
+      "type": 0,
+      "url": "0",
+      "api": "csp_Niuniu",
+      "playerType": 1,
+      "ua": "",
+      "epg": "",
+      "logo": "",
+      "ext": ""
+    },
+    {
+      "name": "畅越直播",
+      "type": 0,
+      "url": "http://smzb.bypbwxx.top/zhibo/shengma/%E7%A5%9E%E9%A9%AC99%E7%9B%B4%E6%92%AD.txt",
+      "playerType": 1
+    },
+    {
+      "name": "畅越直播(备用)",
+      "api": "csp_Pipigou",
+      "ext": "api=http://43.248.116.62:2026&host=smtv&auth=Basic YWRtaW46MTIzNDU2&user=http://134.175.20.168:7700&client=http://134.175.20.168:7700//Client&edition=8.81&app=2"
+    }
+  ],
+  "parses": [
+    {
+      "name": "菲菲资源（屏蔽海外）",
+      "type": 1,
+      "url": "http://91.110.167.179:6100/jx/ff.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "youku",
+          "iqiyi",
+          "qiyi",
+          "letv",
+          "sohu",
+          "tudou",
+          "pptv",
+          "mgtv",
+          "wasu",
+          "bilibili"
+        ]
+      }
+    },
+    {
+      "name": "极速资源",
+      "type": 1,
+      "url": "http://91.110.167.179:6100/jx/jszy.php?url=",
+      "ext": {
+        "flag": [
+          "qq",
+          "youku",
+          "iqiyi",
+          "qiyi",
+          "letv",
+          "sohu",
+          "tudou",
+          "pptv",
+          "mgtv",
+          "wasu",
+          "bilibili"
+        ]
+      }
+    }
+  ],
+  "rules": [
+    {
+      "name": "畅快源",
+      "hosts": [
+        "ccc.chaojichaojichanga.com",
+        "nn.123xiangshang.com",
+        "dyup.ruxiangsuisu.cn",
+        "hlsztemgsplive.miguvideo.com"
+      ],
+      "regex": []
+    }
+  ],
+  "flags": [
+    "m3u8",
+    "mp4"
+  ],
+  "ijk": [
+    {
+      "group": "软解码",
+      "options": [
+        {
+          "category": 4,
+          "name": "opensles",
+          "value": "0"
+        },
+        {
+          "category": 4,
+          "name": "framedrop",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "group": "硬解码",
+      "options": [
+        {
+          "category": 4,
+          "name": "mediacodec",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-auto-rotate",
+          "value": "1"
+        },
+        {
+          "category": 4,
+          "name": "mediacodec-handle-resolution-change",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}
