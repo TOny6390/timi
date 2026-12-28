@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "mtyy",
+      "name": "麦田影院",
+      "type": 3,
+      "api": "csp_Mtyy",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/mtyy.jar;md5;870871069ceaf8ffa0a01b32c3a5a3ac",
+      "ext": "https://www.mtyy1.cc|pub:https://mtyy.tv",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
