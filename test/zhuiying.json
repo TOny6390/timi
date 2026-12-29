@@ -1,0 +1,20 @@
+{
+  "sites": [
+    {
+      "key": "zhuiying",
+      "name": "追影",
+      "type": 3,
+      "api": "csp_Zhuiying",
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/TOny6390/timi/refs/heads/main/test/jar/zhuiying.jar;md5;e7ed79fcf60bfc126e4c7adf994608a1",
+      "ext": "https://www.zhuiying1.cc|https://www.zhuiying3.cc|https://www.zhuiying1.com|https://www.zhuiying3.com|https://www.zhuiying2.com|https://www.zhuiying2.cc|pub:https://www.zhuiying.vip",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    }
+  ],
+  "parses": [],
+  "flags": [],
+  "lives": [],
+  "spider": ""
+}
